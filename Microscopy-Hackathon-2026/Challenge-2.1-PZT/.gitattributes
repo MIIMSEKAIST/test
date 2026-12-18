@@ -1,0 +1,2 @@
+# Preserve byte-level checksums, including CSV line endings.
+* -text

@@ -1,0 +1,7 @@
+/research/raw/
+/.venv/
+/output/
+/recomputed/
+/marker_results/
+__pycache__/
+*.pyc

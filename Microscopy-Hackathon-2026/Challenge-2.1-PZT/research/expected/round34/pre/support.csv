@@ -1,0 +1,11 @@
+src,kind,epoch,risk,event,pairs
+cc,distance,cc,111672,19512,12576
+cc,full,cc,111672,19512,7365
+rt,distance,early,274414,18765,14471
+rt,distance,late,155523,4799,3756
+rt,full,early,274414,18765,9546
+rt,full,late,155523,4799,2830
+tr,distance,early,274414,19302,14694
+tr,distance,late,155523,4235,3306
+tr,full,early,274414,19302,9778
+tr,full,late,155523,4235,2490

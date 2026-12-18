@@ -1,0 +1,7 @@
+src,mode,comparison,metric,runs,minimum,maximum,actual
+tr,direct,amplitude,rmse,10,8.133886388750,8.158629877483,8.059132522443
+rt,direct,amplitude,rmse,10,7.777630926070,7.804289320669,7.771140056792
+tr,direct,neighbors,gain,10,0.221301104434,0.284721125641,0.078263347785
+tr,direct,neighbors,gain_hits,10,23,42,-7
+rt,direct,neighbors,gain,10,0.206609067119,0.246029396961,-0.007692305028
+rt,direct,neighbors,gain_hits,10,27,39,-1
